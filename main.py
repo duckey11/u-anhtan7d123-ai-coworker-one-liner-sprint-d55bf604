@@ -1,6 +1,6 @@
 import os
 
-LINE = "My AI coworker Dimas answered 312 tickets before lunch, asked for a raise at 2 p.m., and fired me in the Friday standup."
+LINE = "Nara, my AI coworker, rejected my timesheet: 'Per policy, one human lunch is capped at 47 minutes.'"
 
 
 def main():
